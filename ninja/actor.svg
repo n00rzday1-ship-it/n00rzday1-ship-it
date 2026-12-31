@@ -1,0 +1,69 @@
+<g id="ninja-parts">
+ <linearGradient id="hood" x2=".9" y2=".65">
+  <stop stop-color="#345f9a"/><stop offset=".3" stop-color="#142653"/><stop offset=".7" stop-color="#091433"/><stop offset="1" stop-color="#050a20"/>
+ </linearGradient>
+ <linearGradient id="silk" x2=".87" y2=".3">
+  <stop stop-color="#1334bb"/><stop offset=".57" stop-color="#1871ff"/><stop offset="1" stop-color="#0ce0ff"/>
+ </linearGradient>
+ <g id="silk-still">
+  <path fill="#036ee7" stroke="#4acfff" d="M0 -27Q-26 -14 -51 -28T-104 -21Q-77 -46 -51 -36T0 -35Z"/>
+  <path fill="url(#silk)" stroke="#6eefff" d="M0 -26C-32 -27 -30 -56 -65 -47Q-87 -40 -119 -56Q-93 -55 -79 -63C-38 -82 -34 -42 0 -35Z"/>
+ </g>
+ <g id="streamers" stroke-linejoin="round">
+  <path fill="#036ee7" stroke="#4acfff" stroke-width=".8" d="M0 -27Q-26 -14 -51 -28T-104 -21Q-77 -46 -51 -36T0 -35Z">
+   <animate attributeName="d" dur="1.8s" repeatCount="indefinite" values="M0 -27Q-26 -14 -51 -28T-104 -21Q-77 -46 -51 -36T0 -35Z;M0 -27Q-28 -46 -51 -30T-103 -43Q-77 -24 -52 -41T0 -35Z;M0 -27Q-26 -14 -51 -28T-104 -21Q-77 -46 -51 -36T0 -35Z"/>
+  </path>
+  <path fill="url(#silk)" stroke="#6eefff" d="M0 -26C-32 -27 -30 -56 -65 -47Q-87 -40 -119 -56Q-93 -55 -79 -63C-38 -82 -34 -42 0 -35Z">
+   <animate attributeName="d" dur="1.8s" repeatCount="indefinite" values="M0 -26C-32 -27 -30 -56 -65 -47Q-87 -40 -119 -56Q-93 -55 -79 -63C-38 -82 -34 -42 0 -35Z;M0 -26C-34 -53 -45 -28 -71 -37Q-96 -48 -109 -72Q-91 -56 -72 -51C-45 -44 -32 -66 0 -35Z;M0 -26C-32 -27 -30 -56 -65 -47Q-87 -40 -119 -56Q-93 -55 -79 -63C-38 -82 -34 -42 0 -35Z"/>
+  </path>
+ </g>
+ <g id="katana" transform="rotate(-43) translate(-7 -71)">
+  <path d="M-3 0H3V100L-2 106Z" fill="#030817" stroke="#75beff" stroke-width="1.2"/>
+  <path d="M0 2V28" stroke="#e4a76f" stroke-width="4" stroke-dasharray="2 3"/>
+  <path d="M-4 0H4M-9 29H9M-4 34H4" stroke="#fed292" stroke-width="3"/>
+ </g>
+ <g id="left-leg">
+  <path d="M-1 -8L-18 -3 -26 10 -25 16 -38 27 -37 32 -19 32 -15 24 -5 18 7 6Z" fill="#080f28" stroke="#589ad6" stroke-width="1.6"/>
+  <path d="M-7 0L-20 7 -18 12 -8 9 -23 18 -29 26 -22 24 -3 14 4 3" fill="#19295a"/>
+  <path d="M-24 17L-16 23M-28 21L-20 27" stroke="#426bb1" stroke-width="2"/>
+  <path d="M-37 31H-20" stroke="#8fddff" stroke-width="1.6"/>
+ </g>
+ <g id="right-leg">
+  <path d="M-6 -7Q8 -12 25 -6Q32 -4 30 6L26 23 39 29V32H14L12 24 15 9 2 13 -8 9Z" fill="#080e25" stroke="#4076bb" stroke-width="1.6"/>
+  <path d="M-3 -4L18 -7Q28 -5 27 3L22 11 21 2 12 8 -1 7 10 2Z" fill="#1e3361"/>
+  <path d="M1 -6L21 -7 27 -4 11 -4Z" fill="#5993dd"/>
+  <path d="M14 13L27 9M14 18L26 14M14 23L25 19" stroke="#315589" stroke-width="2.7"/>
+  <path d="M15 31H38" stroke="#67cdff" stroke-width="1.6"/>
+ </g>
+ <g id="tunic">
+  <path d="M-4 -31Q-17 -28 -15 -14L-11 2Q-2 9 12 3L23 -24 12 -32Z" fill="url(#hood)" stroke="#4baaff" stroke-width="1.4"/>
+  <path fill="#243661" d="M-7 -21L2 -4 7 -4 18 -23 4 -14Z"/>
+  <path d="M13 -21L0 -2M-6 -19L4 -10" stroke="#5376b2" stroke-width="2"/>
+  <path d="M-14 -7L12 -3V4L-14 1Z" fill="#105ddb" stroke="#030a20"/>
+  <path d="M1 -4L6 -6 10 -1 6 4 1 2Z" fill="#ffc786"/><path d="M4 -1H8V1H4Z" fill="#311c35"/>
+ </g>
+ <g id="rear-arm">
+  <path d="M-7 -25Q-16 -29 -21 -18L-25 -9 -39 -3 -46 -5 -51 0 -44 8 -20 1 -6 -12Z" fill="#080e24" stroke="#4da7ff" stroke-width="1.5"/>
+  <path d="M-6 -24Q-20 -28 -22 -13L-15 -11 -4 -18Z" fill="#244780"/>
+  <path d="M-39 -4L-35 5M-35 -5L-31 4M-30 -7L-27 3" stroke="#30578e" stroke-width="2.6"/>
+ </g>
+ <g id="arm">
+  <path d="M0 -7L19 -6 31 -9 34 -6 42 -9 48 -6 46 -1 36 2 30 6 14 8 0 8Q-9 3 0 -7" fill="#080f28" stroke="#5ab9ff" stroke-width="1.4"/>
+  <path d="M-4 -4L4 -10 14 -7 12 5 1 7Z" fill="url(#hood)" stroke="#3876bd"/>
+  <path d="M17 -4L34 -7 31 4 19 5Z" fill="#19325b"/>
+  <path d="M17 -5L20 6M22 -6L25 5M27 -7L30 4" stroke="#4274ac" stroke-width="2"/>
+  <path d="M-1 -6L5 -9 14 -7M19 -4L31 -7" stroke="#80deff" fill="none" stroke-width="1.6"/>
+ </g>
+ <g id="mask">
+  <path d="M-11 -28L-15 -41Q-15 -62 5 -68Q25 -73 35 -52L38 -42 34 -43 31 -28 21 -21Z" fill="url(#hood)" stroke="#08122e" stroke-width="3"/>
+  <path d="M-12 -33Q-23 -58 5 -68Q25 -73 35 -52L38 -42 31 -47 17 -51 3 -41 3 -32 -3 -43 2 -50 -7 -45 0 -55 13 -62Q-7 -60 -12 -33" fill="#244783"/>
+  <path d="M-14 -41Q-15 -62 5 -68Q25 -73 35 -52L38 -42" fill="none" stroke="#50d2ff" stroke-width="2"/>
+  <path d="M-12 -36L-5 -52 10 -59M4 -44L18 -53 31 -48" fill="none" stroke="#377bcb" stroke-width="1.5"/>
+  <path d="M3 -44L19 -51 34 -45 32 -33 24 -24 9 -28Z" fill="#030719"/>
+  <path d="M6 -44Q17 -45 24 -39L34 -44 31 -36 25 -38 14 -35Z" fill="#0d78be"/>
+  <path d="M8 -43L22 -39Q15 -33 8 -43M27 -39L33 -43Q32 -36 27 -39" fill="#b1ffff" stroke="#45faff" stroke-width="1.4"/>
+  <path d="M6 -32L24 -37 30 -32 23 -34 14 -30Z" fill="#21305a"/>
+  <path d="M-14 -32L-15 -39Q3 -29 28 -28L23 -20Q-5 -18 -14 -32Z" fill="url(#silk)" stroke="#38affb"/>
+  <path d="M-11 -32Q0 -23 23 -23" stroke="#154dbd" stroke-width="2" fill="none"/>
+ </g>
+</g>
