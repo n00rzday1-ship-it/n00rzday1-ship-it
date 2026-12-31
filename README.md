@@ -1,1 +1,1 @@
-<img src="./assets/ninja.svg" width="100%" alt="My GitHub contributions over the last year. A ninja jumps across moonlit rooftops and throws a shuriken at each active day.">
+<img src="./assets/ninja.svg" width="100%" alt="GitNinja · A ninja leaps across moonlit rooftops and throws a shuriken at each of my active days on GitHub.">
