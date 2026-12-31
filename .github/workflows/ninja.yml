@@ -34,12 +34,12 @@ jobs:
         run: python3 ninja/render.py
       - name: Publish only a changed calendar
         run: |
-          git add -- assets/ninja.svg
+          git add -- assets/contributions.svg
           if git diff --cached --quiet; then
             echo "Calendar unchanged"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Refresh the ninja contribution calendar" -- assets/ninja.svg
+          git commit -m "Refresh the contribution calendar" -- assets/contributions.svg
           git push origin HEAD:main

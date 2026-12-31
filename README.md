@@ -1,3 +1,6 @@
-<img src="./assets/banner.webp" width="100%" alt="Ethical Hacker · Security Researcher · Open Source">
+<p align="center">
+  <img src="./assets/badges/security-researcher.svg" alt="Security Researcher"><br>
+  <img src="./assets/badges/open-source.svg" alt="Open Source">
+</p>
 
-<img src="./assets/ninja.svg" width="100%" alt="My GitHub contribution calendar. A ninja jumps across moonlit rooftops and throws a shuriken at each active day.">
+<img src="./assets/contributions.svg" width="100%" alt="My GitHub contributions over the past year. A ninja leaps across rooftops and throws a shuriken at each active day.">

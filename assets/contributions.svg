@@ -8,9 +8,6 @@
   @media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}}
 </style>
 <defs>
- <linearGradient id="ice-ink" x2=".2" y2="1">
-  <stop stop-color="#acfcff"/><stop offset=".4" stop-color="#4de4ff"/><stop offset="1" stop-color="#2595ff"/>
- </linearGradient>
  <clipPath id="frame"><rect width="1120" height="448" rx="19"/></clipPath>
  <linearGradient id="sky" x2="0" y2="1">
   <stop stop-color="#050c2c"/><stop offset=".38" stop-color="#102969"/><stop offset=".77" stop-color="#2661b5"/><stop offset="1" stop-color="#847cce"/>
@@ -210,15 +207,6 @@
  <path d="M0 211H1120" stroke="#6dace5" stroke-width="2"/><path d="M0 212H1120" stroke="#182648" stroke-width="2"/>
  <path d="M204 211H617" stroke="url(#mist)" stroke-width="3"/>
  <rect y="234" width="1120" height="214" fill="url(#water)"/>
- <g id="calendar-emblem" aria-hidden="true" transform="translate(42 422) scale(.76)">
-   <g transform="rotate(15)">
-    <path fill="url(#ice-ink)" d="M0 -23Q1 -12 11 -9L23 0Q12 1 9 11L0 23Q-1 12 -11 9L-23 0Q-12 -1 -9 -11Z"/>
-    <path fill="#eefeff" d="M0 -23L-1 -9 -9 -11ZM23 0L9 -1 11 -9ZM0 23L1 9 9 11ZM-23 0L-9 1 -11 9Z"/>
-   </g>
-   <path d="M-12 0Q-10 -10 0 -11Q10 -10 12 0L8 8 0 13 -8 8Z" fill="#07122d" stroke="#64ddff" stroke-width="1.15"/>
-   <path d="M-10 -2L0 -9 10 -2 0 -5ZM-8 4L0 2 8 4 0 10Z" fill="#225296"/>
-   <path d="M-8.5 -2L-1 0Q-6 4 -8.5 -2M8.5 -2L1 0Q6 4 8.5 -2" fill="#a4ffff"/>
- </g>
  <rect x="66.5" y="264.5" width="15" height="15" rx="3" fill="#192a43" data-date="2025-12-28" data-level="0"/>
 <rect x="66.5" y="283.5" width="15" height="15" rx="3" fill="#192a43" data-date="2025-12-29" data-level="0"/>
 <rect x="66.5" y="302.5" width="15" height="15" rx="3" fill="#192a43" data-date="2025-12-30" data-level="0"/>
@@ -603,7 +591,7 @@
 <text x="54" y="296" text-anchor="end">Mon</text>
 <text x="54" y="334" text-anchor="end">Wed</text>
 <text x="54" y="372" text-anchor="end">Fri</text>
-<text class="stat" x="72" y="428"><tspan class="n">573 contributions</tspan><tspan dx="9" fill="#6a89ae">·</tspan><tspan dx="9">23 active days</tspan></text>
+<text class="stat" x="28" y="428"><tspan class="n">573 contributions</tspan><tspan dx="9" fill="#6a89ae">·</tspan><tspan dx="9">23 active days</tspan></text>
 <text x="928" y="427" text-anchor="end">Less</text><text x="1050" y="427">More</text>
 <rect x="940" y="414" width="15" height="15" rx="3" fill="#192a43"/>
 <rect x="961" y="414" width="15" height="15" rx="3" fill="#128350"/>

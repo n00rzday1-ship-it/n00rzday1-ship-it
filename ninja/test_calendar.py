@@ -49,7 +49,9 @@ class CalendarTests(unittest.TestCase):
         self.assertIsNotNone(root.find('.//*[@data-target="' + str(latest) + '"]'))
         footer = root.find('.//*[@class="stat"]')
         self.assertEqual(''.join(footer.itertext()), '2 contributions·2 active days')
-        self.assertEqual(footer.get('x'), '72')
+        self.assertEqual(footer.get('x'), '28')
+        self.assertIsNone(root.find('.//*[@id="calendar-emblem"]'))
+        self.assertEqual(render.PAPER.name, 'contributions.svg')
 
     def test_trajectory_and_loop(self):
         for active in (set(), {368}, {0,153}, set(range(346,369)), set(range(369))):

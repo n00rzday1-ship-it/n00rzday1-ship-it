@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 64" width="444" height="64" role="img" aria-labelledby="role">
+  <title id="role">OPEN SOURCE</title>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2=".96" y2=".38">
+      <stop stop-color="#4520bc"/><stop offset=".38" stop-color="#7026df"/>
+      <stop offset=".78" stop-color="#9025de"/><stop offset="1" stop-color="#7621d1"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".1" y2="1">
+      <stop stop-color="#d4bbff"/><stop offset=".46" stop-color="#925dff"/><stop offset="1" stop-color="#7234dc"/>
+    </linearGradient>
+    <linearGradient id="shine">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="shape"><path d="M11 0H297Q302 0 302 5V43L291 54H5Q0 54 0 49V11Z"/></clipPath>
+  </defs>
+  <style>@media(prefers-reduced-motion: reduce){.shine{display:none}}</style>
+  <g transform="translate(71 5)">
+    <g clip-path="url(#shape)">
+      <rect width="302" height="54" fill="url(#violet)"/>
+      <path d="M0 0H71L57 54H0Z" fill="#210b67" opacity=".42"/>
+      <path d="M71 0L57 54" stroke="#e2ceff" stroke-opacity=".45"/>
+      <path d="M0 11L11 0H46" fill="none" stroke="#89f4ff" stroke-width="4"/>
+      <path d="M273 54L287 0H303V54Z" fill="#d993ff" opacity=".16"/>
+      <path d="M279 54L289 54L302 41" stroke="#eabaff" stroke-width="4" fill="none"/>
+      <g class="shine">
+        <path d="M-95 0H0L-26 54H-121Z" fill="url(#shine)">
+          <animateTransform attributeName="transform" type="translate" values="0 0;424 0;424 0" keyTimes="0;.25;1" dur="9s" begin="1.22s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+    <path d="M11 0H297Q302 0 302 5V43L291 54H5Q0 54 0 49V11Z" fill="none" stroke="url(#edge)" stroke-width="1"/>
+    <g transform="translate(32 27)" fill="none" stroke="#fcfaff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-9 -7V7M-9 7C-9 -3 9 5 9 -7" stroke-width="3"/>
+    <circle cx="-9" cy="-11" r="4.2"/><circle cx="-9" cy="11" r="4.2"/><circle cx="9" cy="-11" r="4.2"/>
+    </g>
+    <text x="85" y="34.5" fill="#fff" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" letter-spacing="3" textLength="184" lengthAdjust="spacingAndGlyphs">OPEN SOURCE</text>
+  </g>
+</svg>

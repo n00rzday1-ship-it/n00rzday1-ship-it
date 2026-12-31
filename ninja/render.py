@@ -9,7 +9,7 @@ from calendar_data import fetch
 from landscape import details, use
 
 HERE = Path(__file__).resolve().parent
-PAPER = HERE.parent / 'assets' / 'ninja.svg'
+PAPER = HERE.parent / 'assets' / 'contributions.svg'
 COLORS = ('#192a43','#128350','#17ac60','#2ad679','#65fa9a')
 HOME = 403
 FLOOR = 178
@@ -34,7 +34,7 @@ def chart(total, days):
         parts.append(f'<text x="54" y="{277+19*row}" text-anchor="end">{name}</text>')
     n = len(targets)
     active = f'{n} active day{"s" if n != 1 else ""}'
-    parts.append(f'<text class="stat" x="72" y="428"><tspan class="n">{stats}</tspan>'
+    parts.append(f'<text class="stat" x="28" y="428"><tspan class="n">{stats}</tspan>'
                  f'<tspan dx="9" fill="#6a89ae">·</tspan><tspan dx="9">{active}</tspan></text>')
     parts.append('<text x="928" y="427" text-anchor="end">Less</text><text x="1050" y="427">More</text>')
     for i, color in enumerate(COLORS):
