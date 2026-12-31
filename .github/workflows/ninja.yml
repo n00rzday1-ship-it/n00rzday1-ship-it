@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   draw:
-    if: github.repository == 'n00rzday1-ship-it/n00rzday1-ship-it'
+    if: github.repository_id == '1519136126'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
