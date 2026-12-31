@@ -37,15 +37,19 @@ class CalendarTests(unittest.TestCase):
         self.assertRaises(ValueError, data.validate, 1, days)
         self.assertRaises(ValueError, data.validate, 1, year(set()))
 
-    def test_gitninja_logo(self):
-        svg, _ = render.render(1, year({351}))
+    def test_calendar_footer_and_next_day(self):
+        # A refresh must include new activity while keeping the compact footer.
+        days = year({351})
+        days.pop(min(days))
+        latest = max(days) + timedelta(days=1)
+        days[latest] = 3
+        svg, _ = render.render(2, days)
         root = ET.fromstring(svg)
-        marks = root.findall('.//*[@id="gitninja-logo"]')
-        self.assertEqual(len(marks), 1)
-        self.assertEqual(marks[0].get("aria-label"), "GitNinja")
-        self.assertTrue(marks[0].findall(".//{*}path"))
-        self.assertNotIn(marks[0], root.findall('.//*[@class="motion"]//*'))
-        self.assertNotIn(marks[0], root.findall('.//{*}defs//*'))
+        self.assertEqual(root.find('{*}title').text, f'Contribution calendar · @{data.OWNER}')
+        self.assertIsNotNone(root.find('.//*[@data-target="' + str(latest) + '"]'))
+        footer = root.find('.//*[@class="stat"]')
+        self.assertEqual(''.join(footer.itertext()), '2 contributions·2 active days')
+        self.assertEqual(footer.get('x'), '72')
 
     def test_trajectory_and_loop(self):
         for active in (set(), {368}, {0,153}, set(range(346,369)), set(range(369))):

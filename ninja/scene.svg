@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="448" viewBox="0 0 1120 448" role="img" aria-labelledby="title desc">
-<title id="title">GitNinja · @n00rzday1-ship-it</title>
+<title id="title">Contribution calendar · @n00rzday1-ship-it</title>
 <desc id="desc">$summary</desc>
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;fill:#95abc9}
@@ -138,9 +138,7 @@
  <path d="M0 211H1120" stroke="#6dace5" stroke-width="2"/><path d="M0 212H1120" stroke="#182648" stroke-width="2"/>
  <path d="M204 211H617" stroke="url(#mist)" stroke-width="3"/>
  <rect y="234" width="1120" height="214" fill="url(#water)"/>
- <!-- The emblem and lettering are paths so the mark is independent of installed fonts. -->
- <g id="gitninja-logo" role="img" aria-label="GitNinja">
-  <g transform="translate(45 422)">
+ <g id="calendar-emblem" aria-hidden="true" transform="translate(42 422) scale(.76)">
    <g transform="rotate(15)">
     <path fill="url(#ice-ink)" d="M0 -23Q1 -12 11 -9L23 0Q12 1 9 11L0 23Q-1 12 -11 9L-23 0Q-12 -1 -9 -11Z"/>
     <path fill="#eefeff" d="M0 -23L-1 -9 -9 -11ZM23 0L9 -1 11 -9ZM0 23L1 9 9 11ZM-23 0L-9 1 -11 9Z"/>
@@ -148,18 +146,6 @@
    <path d="M-12 0Q-10 -10 0 -11Q10 -10 12 0L8 8 0 13 -8 8Z" fill="#07122d" stroke="#64ddff" stroke-width="1.15"/>
    <path d="M-10 -2L0 -9 10 -2 0 -5ZM-8 4L0 2 8 4 0 10Z" fill="#225296"/>
    <path d="M-8.5 -2L-1 0Q-6 4 -8.5 -2M8.5 -2L1 0Q6 4 8.5 -2" fill="#a4ffff"/>
-  </g>
-  <g transform="translate(78 408) skewX(-11) scale(1.08)" fill-rule="evenodd">
-   <path fill="#f2fbff" d="M22 0H6L0 6V20L4 24H22V10H11V15H16V19H8L6 17V8L9 5H19Z
-    M25 0H31V5H25ZM25 7H31V24H25Z
-    M36 3L42 1V7H49L47 12H42V18L43 19H49L47 24H39L36 21V12H33V7H36Z"/>
-   <path fill="url(#ice-ink)" d="M52 24V0H58L69 14V0H75V24H69L58 10V24Z
-    M78 0H84V5H78ZM78 7H84V24H78Z
-    M87 7H102L106 11V24H100V13L99 12H93V24H87Z
-    M109 0H115V5H109ZM109 7H115V25L110 30H103L105 25H108L109 24Z
-    M122 7H137V24H122L118 20V11ZM125 12L124 13V18L125 19H131V12Z"/>
-  </g>
-  <path d="M244 410V434" stroke="#385472" stroke-width="1.3"/>
  </g>
  $calendar
  $animation

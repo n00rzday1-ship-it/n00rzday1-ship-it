@@ -1,4 +1,4 @@
-name: GitNinja contribution calendar
+name: Update contribution calendar
 
 on:
   schedule:
